@@ -1,0 +1,13 @@
+{
+  "name": "my-images-data",
+  "private": true,
+  "type": "module",
+  "description": "个人图库数据仓库：图片 + 索引 + 导入工具",
+  "scripts": {
+    "build": "node tools/build-lib.mjs",
+    "build:dry": "node tools/build-lib.mjs --dry"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}
